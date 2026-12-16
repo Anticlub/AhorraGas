@@ -1,3 +1,4 @@
+
 # Built application files
 *.apk
 *.ap_
@@ -19,29 +20,37 @@ build/
 .gradle/
 **/build/
 
-# Local configuration file (sdk path, etc)
+# Local configuration file (SDK path, etc.)
 local.properties
 
-# Log Files
+# Log files
 *.log
 
 # Android Studio specific
 .idea/
 *.iml
 *.iws
+.kotlin/
 
-# Keystore files (VERY IMPORTANT not to upload)
+# Keystore files (NEVER upload)
 *.jks
 *.keystore
+*.p12
+*.pem
+*.key
+
+# Signing configuration (NEVER upload)
+keystore.properties
+secrets.properties
 
 # External native build folder
 .externalNativeBuild/
 .cxx/
 
-# Google Services (if you don't want to expose keys)
+# Google Services configuration
 google-services.json
 
-# Captures (Android Studio screenshots folder)
+# Android Studio screenshots
 captures/
 
 # Navigation editor temp files
@@ -50,6 +59,3 @@ captures/
 # OS generated files
 .DS_Store
 Thumbs.db
-app/google-services.json
-# Configuración de firma (NUNCA subir)
-keystore.properties
